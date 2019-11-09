@@ -1,7 +1,7 @@
 Welcome to the robo_car wiki!
 
 # About the Project
-One of the easiest ways to explore autonomous driving concepts is to experiment with low-cost mobile robots. That said, I decided to buy an off-the-shelf mobile robot and begin tinkering!
+One of the easiest ways to explore autonomous driving concepts is to experiment with low-cost mobile robots. That said, I decided to buy off-the-shelf mobile robots and begin tinkering!
 
 Robot kits: 
 * [1st Robot Kit](https://www.amazon.com/gp/product/B07KPZ8RSZ/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
@@ -10,12 +10,12 @@ Robot kits:
 ## Overview
 To make a system autonomous, the system must implement the following:
 
-* Environment Sensing
-* Environment Perception
+* Environment and Self Sensing
+* Environment and Self Perception
 * Path Planning
 * Actuation
 
-Most robotics kits (such as the ones linked above) are intended for children to learn the basics of programming and robotics. Unfortunately this means the microcontrollers and sensors in the kits listed above are inadequate to do the type of closed-loop feedback control I needed. This is when I got the idea to begin creating a robot platform that could be used by college students and professionals to do more advanced research.
+Most robotics kits (such as the ones linked above) are intended for children to learn the basics of programming and robotics. Unfortunately this means the microcontrollers and sensors are typically inadequate to do any of the above mentioned concepts at the level I desired. This is when I got the idea to begin creating a low-cost robot platform that could be used by college students and professionals to do more advanced research.
 
 ## Actuation
 I decided to begin by starting at the actuation phase. 
@@ -30,7 +30,7 @@ Components currently used:
 * Wheels: From 1st Robot kit
 
 ### Controls
-My concept uses a FRDM K64F development board to control the actuation. My requirements for this board were to handle the following tasks:
+My concept uses a FRDM K64F development board to control the actuation. My initial requirements for this board were to handle the following tasks:
 
 * Measure the wheel speeds via the wheel encoders (period measurement method)
 * Perform digital low pass filtering on the wheel speed measurements
@@ -44,7 +44,7 @@ My concept uses a FRDM K64F development board to control the actuation. My requi
 While an Arduino could handle most of these tasks, the FRDM K64F has more I/O and uses an ARM M4 cortex running at 120MHz. The extra I/O and clock cycles will allow room for expansion.
 
 ## Robot State Estimation
-Another responsibility of the FRDM K64F is to measure and estimate the robot's inertial states. This is achieved by using the following:
+Another responsibility of the FRDM K64F is to measure and estimate the robot's inertial states. This is achieved by using the following sensors:
 
 * FXOS8700CQ
 * MPU6050
