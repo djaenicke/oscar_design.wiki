@@ -18,7 +18,10 @@ To make a system autonomous, the system must implement the following:
 Most robotics kits (such as the ones linked above) are intended for children to learn the basics of programming and robotics. Unfortunately this means the microcontrollers and sensors in the kits listed above are inadequate to do the type of closed-loop feedback control I needed. This is when I got the idea to begin creating a robot platform that could be used by college students and professionals to do more advanced research.
 
 ## Actuation
-I decided to begin by starting at the actuation phase. For the robot's drivetrain, I decided to use a differential drive. Modeling differential drives is well understood and easy to implement. The drive consists of two DC motors, two hall effect wheel speed encoders, and a motor driver.
+I decided to begin by starting at the actuation phase. 
+
+### Drivetrain
+For the robot's drivetrain, I decided to use a differential drive. Modeling differential drives is well understood and easy to implement. The drive consists of two DC motors, two hall effect wheel speed encoders, and a motor driver.
 
 Components currently used:
 * Wheel encoders: https://www.sparkfun.com/products/12629
@@ -26,5 +29,26 @@ Components currently used:
 * Motor Driver: L298N (likely to be replaced by a more efficient driver)
 * Wheels: From 1st Robot kit
 
-My concept uses a FRDM K64F development board to control the actuation. My requirements for this board to handle the following:
+### Controls
+My concept uses a FRDM K64F development board to control the actuation. My requirements for this board were to handle the following tasks:
+
+* Measure the wheel speeds via the wheel encoders (period measurement method)
+* Perform digital low pass filtering on the wheel speed measurements
+* Measure the battery supply voltage to determine actuation range
+* Perform digital low pass filtering on the battery voltage measurement
+* Implement logging via UART and/or SD card
+* Implement two PID controllers for the two wheels
+* Accept user commands via UART interface
+* Implement a go-to-point controller for moving to a new (X,Y) coordinate in the global frame
+
+While an Arduino could handle most of these tasks, the FRDM K64F has more I/O and uses an ARM M4 cortex running at 120MHz. The extra I/O and clock cycles will allow room for expansion.
+
+## Robot State Estimation
+Another responsibility of the FRDM K64F is to measure and estimate the robot's inertial states. This is achieved by using the following:
+
+* FXOS8700CQ
+* MPU6050
+* Odometry data
+
+The data is currently used as is. To improve performance, sensor fusion via Kalman filters will be implemented.
 
