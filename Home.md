@@ -54,7 +54,9 @@ The data is currently used as is. To improve performance, sensor fusion via Kalm
 
 ## Sensing, Perception, and Path Planning
 ### Sensing
-The sensor suite for the robot is still undecided. I would like to equip the robot with a front facing camera and a 360 degree lidar.
+The full sensor suite for the robot is still undecided. I would like to equip the robot with a front facing camera and a 360 degree lidar.
+
+Lidar - http://www.slamtec.com/en/lidar/a1
 
 ### Peception and Path Planning
 A Raspberry Pi or similar microprocessor capable of running Ubuntu and ROS will be used to handle the perception and path planning. The microprocessor will interact with the K64F via a serial link that will allow two way communication.
