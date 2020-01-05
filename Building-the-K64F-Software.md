@@ -11,6 +11,7 @@ To begin, review the following to familiarize yourself with the K64F
 6. Install the SDK (details below)
 
 ### Importing the robo_car MCUXpresso IDE C/C++ project
+* Open MCUXpresso and use the workspace created in step 4 above
 * Go to the "Project" pane on the left side of the screen and click "import projects..."
 * Expand the "General" folder, select "Existing Projects into the Workspace", and click "Next >"
 * Choose the "Select root directory:" radio button and click "Browse".
@@ -19,6 +20,7 @@ To begin, review the following to familiarize yourself with the K64F
 * Click "Finish" on the bottom right
 
 ### Installing the SDK
+* Open MCUXpresso and use the workspace created in step 4 above
 * Locate the "Installed SDKs" tab in the pane at the bottom of the MCUXpresso IDE
 * Right click and select "Import archive..."
 * Navigate to the robo_car SDK zip package that was downloaded in step 3.
