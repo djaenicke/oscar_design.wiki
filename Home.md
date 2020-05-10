@@ -21,7 +21,7 @@ Most robotics kits (such as the ones linked above) are intended for children to 
 I decided to begin by starting at the actuation phase. 
 
 ### Drivetrain
-For the robot's drivetrain, I decided to use a differential drive. Modeling differential drives is well understood and easy to implement. The drive consists of two DC motors, two hall effect wheel speed encoders, and a motor driver.
+For the robot's drivetrain, I utilized a differential drive. Modeling differential drives is well understood and easy to implement. The drive consists of two DC motors, two hall effect wheel speed encoders, and a motor driver.
 
 Components currently used:
 * Wheel encoders: https://www.sparkfun.com/products/12629
