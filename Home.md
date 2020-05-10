@@ -1,11 +1,12 @@
 Welcome to the robo_car wiki!
 
 # About the Project
-One of the easiest ways to explore autonomous driving concepts is to experiment with low-cost mobile robots. That said, I decided to buy off-the-shelf mobile robots and begin tinkering!
+One of the easiest ways to explore robotics concepts is to experiment with low-cost mobile robots. These robots are great for kids and aspiring engineers to begin learning fundamentals.
 
-Robot kits: 
-* [1st Robot Kit](https://www.amazon.com/gp/product/B07KPZ8RSZ/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
-* [2nd Robot Kit](https://www.amazon.com/gp/product/B01JYHI2UE/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
+Here's an example of such a kit I purchased:
+* https://www.amazon.com/gp/product/B07KPZ8RSZ/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1
+
+One major downside of these types of kits is they don't really allow for autonomous control, i.e. they lack the sensors and compute capability. To achieve any type of autonomy, more expensive kits costing hundreds of dollars are necessary. Instead of purchasing one of these kits, I decided to kick off an open source project for developing a robot platform with similar capability.
 
 ## Overview
 To make a system autonomous, the system must implement the following:
