@@ -26,7 +26,7 @@ For the robot's drivetrain, I utilized a differential drive. Modeling differenti
 Components currently used:
 * Wheel encoders: https://www.sparkfun.com/products/12629
 * Motors: https://www.sparkfun.com/products/13302
-* Motor Driver: TB6612 https://www.amazon.com/Adafruit-TB6612-Stepper-Driver-Breakout/dp/B00VY32VU4/ref=sr_1_7?dchild=1&keywords=TB6612&qid=1589134018&s=electronics&sr=1-7
+* Motor Driver: https://www.amazon.com/Adafruit-TB6612-Stepper-Driver-Breakout/dp/B00VY32VU4
 * Wheels: From 1st Robot kit
 
 ### Controls
