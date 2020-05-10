@@ -26,18 +26,9 @@ The goal of this project is to have a robot platform that is capable of:
 
 ## Software
 
-* [Robot State Estimation]()
+* [Robot State Estimation](https://github.com/djaenicke/robo_car/wiki/Pose-Estimation)
 * [Environment Sensing]()
 * [Path Planning]()
-
-## Robot State Estimation
-Another responsibility of the FRDM K64F is to measure and estimate the robot's inertial states. This is achieved by using the following sensors:
-
-* FXOS8700CQ
-* MPU6050
-* Odometry data
-
-The data is currently used as is. To improve performance, sensor fusion via Kalman filters will be implemented.
 
 ## Sensing, Perception, and Path Planning
 ### Sensing
