@@ -8,38 +8,27 @@ Here's an example of such a kit I purchased:
 
 One major downside of these types of kits is they don't allow for autonomous control, i.e. they lack the sensors and compute capability. To achieve any type of autonomy, more expensive kits costing hundreds of dollars are necessary. Instead of purchasing one of those kits, I decided to kick off an open source project for developing a robot platform with similar capability.
 
-## Overview
-To make a system autonomous, the system must implement the following:
+## Project Goal
+The goal of this project is to have a robot platform that is capable of:
 
 * Environment and Self Sensing
 * Environment and Self Perception
 * Path Planning
 * Actuation
 
-## Actuation
+## Hardware
 
-### Drivetrain
-For the robot's drivetrain, I utilized a differential drive. Modeling differential drives is well understood and easy to implement. The drive consists of two DC motors, two hall effect wheel speed encoders, and a motor driver.
+* [Parts List](https://github.com/djaenicke/robo_car/wiki/Parts-List)
+* [The Brains](https://github.com/djaenicke/robo_car/wiki/The-Brains)
+* [I/O Shield](https://github.com/djaenicke/robo_car/wiki/IO-Controller-Shield)
+* [Drivetrain](https://github.com/djaenicke/robo_car/wiki/Drivetrain)
+* [Mechanical](https://github.com/djaenicke/robo_car/wiki/Mechanical)
 
-Components currently used:
-* Wheel encoders: https://www.sparkfun.com/products/12629
-* Motors: https://www.sparkfun.com/products/13302
-* Motor Driver: https://www.amazon.com/Adafruit-TB6612-Stepper-Driver-Breakout/dp/B00VY32VU4
-* Wheels: from robot kit linked above
+## Software
 
-### Controls
-My concept uses a FRDM K64F development board to control the actuation. The initial requirements for this board were to handle the following tasks:
-
-* Measure the wheel speeds via the wheel encoders (period measurement method)
-* Perform digital low pass filtering on the wheel speed measurements
-* Measure the battery supply voltage to determine actuation range
-* Perform digital low pass filtering on the battery voltage measurement
-* Implement logging via UART and/or SD card
-* Implement two PID controllers for the two wheels
-* Accept user commands via UART interface
-* Implement a go-to-point controller for moving to a new (X,Y) coordinate in the global frame
-
-While an Arduino could handle most of these tasks, the FRDM K64F has more I/O and uses an ARM M4 cortex running at 120MHz. The extra I/O and clock cycles will allow room for expansion.
+* [Robot State Estimation]()
+* [Environment Sensing]()
+* [Path Planning]()
 
 ## Robot State Estimation
 Another responsibility of the FRDM K64F is to measure and estimate the robot's inertial states. This is achieved by using the following sensors:
